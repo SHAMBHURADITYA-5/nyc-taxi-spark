@@ -1,0 +1,186 @@
+{
+  "rows": {
+    "raw": 103563330,
+    "trips": 100871041,
+    "quarantined": 2692283,
+    "duplicates": 6
+  },
+  "reasons": {
+    "impossible_distance": 4136,
+    "no_charge": 77146,
+    "refund_pair": 2609714,
+    "wrong_month": 1287
+  },
+  "months": 30,
+  "seconds": 400,
+  "first_half": {
+    "all_trips": {
+      "2024": 19843829,
+      "2025": 23266722,
+      "change": 0.1724915589627385
+    },
+    "app": {
+      "2024": 1975135,
+      "2025": 5379148,
+      "change": 1.723433081789346
+    },
+    "metered": {
+      "2024": 17868694,
+      "2025": 17887574,
+      "change": 0.0010565965257449683
+    },
+    "naive": {
+      "2024": 17673999,
+      "2025": 17510448,
+      "change": -0.009253763112694546
+    }
+  },
+  "toll_zones": [
+    4,
+    12,
+    13,
+    45,
+    48,
+    50,
+    68,
+    79,
+    87,
+    88,
+    90,
+    100,
+    107,
+    113,
+    114,
+    125,
+    137,
+    144,
+    148,
+    158,
+    161,
+    162,
+    163,
+    164,
+    170,
+    186,
+    209,
+    211,
+    224,
+    229,
+    230,
+    231,
+    232,
+    233,
+    234,
+    246,
+    249,
+    261
+  ],
+  "speed": {
+    "metered": {
+      "toll": {
+        "toll_zone": 0.016790289485491217,
+        "upper_manhattan": -0.019174105848024148,
+        "difference": 0.035964395333515364,
+        "low": 0.009170005228311262,
+        "high": 0.06106982425617975,
+        "mph": {
+          "2024 toll": 7.363682576655035,
+          "2024 upper": 8.631053358994322,
+          "2025 toll": 7.487320938796341,
+          "2025 upper": 8.46556062830902
+        }
+      },
+      "placebo": {
+        "toll_zone": -0.07155755303582534,
+        "upper_manhattan": -0.020836965217789438,
+        "difference": -0.0507205878180359,
+        "low": -0.07419589390372473,
+        "high": -0.02587567240362097,
+        "mph": {
+          "2023 toll": 7.931221370514495,
+          "2023 upper": 8.814725487379205,
+          "2024 toll": 7.363682576655035,
+          "2024 upper": 8.631053358994322
+        }
+      }
+    },
+    "all": {
+      "toll": {
+        "toll_zone": 0.027222453259010404,
+        "upper_manhattan": -0.0002654333483439464,
+        "difference": 0.02748788660735435,
+        "low": 0.0008436460584175353,
+        "high": 0.05332983110454818,
+        "mph": {
+          "2024 toll": 7.448427660333799,
+          "2024 upper": 8.751677460358968,
+          "2025 toll": 7.651192134170356,
+          "2025 upper": 8.749354473307037
+        }
+      },
+      "placebo": {
+        "toll_zone": -0.06316481326725298,
+        "upper_manhattan": -0.009614242694938602,
+        "difference": -0.05355057057231438,
+        "low": -0.07723365123705156,
+        "high": -0.028337795770317323,
+        "mph": {
+          "2023 toll": 7.950627565890766,
+          "2023 upper": 8.836635013990056,
+          "2024 toll": 7.448427660333799,
+          "2024 upper": 8.751677460358968
+        }
+      }
+    }
+  },
+  "last_month_by_vendor": [
+    {
+      "vendor": 2,
+      "app_booked": true,
+      "trips": 1042654,
+      "same_times": 43,
+      "no_passenger_count": 1042654,
+      "negative_fare": 201755
+    },
+    {
+      "vendor": 2,
+      "app_booked": false,
+      "trips": 2239289,
+      "same_times": 11,
+      "no_passenger_count": 0,
+      "negative_fare": 0
+    },
+    {
+      "vendor": 1,
+      "app_booked": true,
+      "trips": 168202,
+      "same_times": 27,
+      "no_passenger_count": 168202,
+      "negative_fare": 0
+    },
+    {
+      "vendor": 7,
+      "app_booked": false,
+      "trips": 67543,
+      "same_times": 67543,
+      "no_passenger_count": 0,
+      "negative_fare": 0
+    },
+    {
+      "vendor": 1,
+      "app_booked": false,
+      "trips": 661976,
+      "same_times": 654,
+      "no_passenger_count": 0,
+      "negative_fare": 0
+    },
+    {
+      "vendor": 6,
+      "app_booked": true,
+      "trips": 1475,
+      "same_times": 6,
+      "no_passenger_count": 1475,
+      "negative_fare": 0
+    }
+  ]
+}
