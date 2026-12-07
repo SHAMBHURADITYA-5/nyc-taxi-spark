@@ -77,10 +77,11 @@ Spark earns its place when the data outgrows one machine. Most of this code woul
 
 ## Run it
 
-You'll need Java 17 or newer. Put the [yellow taxi files](https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page) for January 2023 to June 2025 and the zone lookup table in `data/raw/`.
+You'll need Java 17 or newer, and about 4 GB of disk space. The data comes from the [NYC Taxi and Limousine Commission](https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page).
 
 ```bash
 pip install -e ".[dev]"
+python -m taxi.download --raw data/raw
 python -m taxi.pipeline --raw data/raw --out data/out
 python -m taxi.analyse --out data/out --zones data/raw/taxi_zone_lookup.csv
 pytest
@@ -88,6 +89,7 @@ pytest
 
 | File | What it does |
 | --- | --- |
+| [download.py](taxi/download.py) | Fetches the monthly files |
 | [clean.py](taxi/clean.py) | The rules |
 | [pipeline.py](taxi/pipeline.py) | Runs each month and checks that the rows add up |
 | [analyse.py](taxi/analyse.py) | Growth, toll comparison and charts |
